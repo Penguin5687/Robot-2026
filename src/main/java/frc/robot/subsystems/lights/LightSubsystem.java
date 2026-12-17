@@ -15,6 +15,7 @@ import edu.wpi.first.wpilibj.Timer;
 import edu.wpi.first.wpilibj.util.Color;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import frc.robot.Constants;
+import frc.robot.Robot;
 import frc.robot.RobotContainer;
 import frc.robot.libraries.ProjectileSimulation.TargetErrorCode;
 import frc.robot.libraries.SubsystemStateMachine;
@@ -44,6 +45,9 @@ public class LightSubsystem extends SubsystemBase {
         }
 
         if (DriverStation.isEnabled()) {
+            if (Constants.LightConstants.CHRISTMAS_TIME == true) {
+                return Constants.LightConstants.COLOR_SANTA;
+            }
             if (RobotContainer.turretSubsystem.getCurrentState() == TurretState.HOMING) {
                 return Constants.LightConstants.COLOR_TURRET_HOMING;
             }

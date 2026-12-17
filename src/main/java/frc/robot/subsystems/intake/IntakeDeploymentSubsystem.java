@@ -149,10 +149,10 @@ public class IntakeDeploymentSubsystem extends SubsystemStateMachine<frc.robot.s
 
         intakeDeploymentVoltageRight = MathUtil.clamp(intakeDeploymentVoltageRight, -9, 9);
         intakeDeploymentVoltageLeft = MathUtil.clamp(intakeDeploymentVoltageLeft, -9, 9);
-        System.out.println(getCurrentState());
-        System.out.println(getDesiredState());
-        System.out.println("Deployed Sensor" + io.getDeployedSensor());
-        System.out.println("Retracted Sensor" + io.getRetractedSensor());
+        //System.out.println(getCurrentState());
+        //System.out.println(getDesiredState());
+        //System.out.println("Deployed Sensor" + io.getDeployedSensor());
+        //System.out.println("Retracted Sensor" + io.getRetractedSensor());
         io.setDeploymentMotor1Voltage(intakeDeploymentVoltageRight);
         io.setDeploymentMotor2Voltage(intakeDeploymentVoltageLeft);
 

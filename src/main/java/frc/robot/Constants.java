@@ -48,7 +48,7 @@ public final class Constants {
         public static final boolean ENABLED = true;
         
         public static final File SWERVE_DIRECTORY = new File(Filesystem.getDeployDirectory(), "swerve"); // File with swerve configs.
-        public static final LinearVelocity MAX_SPEED = MetersPerSecond.of(4.25); // Maximum speed the swerve drive can go
+        public static final LinearVelocity MAX_SPEED = MetersPerSecond.of(2); // Maximum speed the swerve drive can go Default: 4.25
         public static final Angle GYRO_OFFSET = Degree.of(0);
 
         public static final double DRIVE_P = 2;
@@ -135,7 +135,7 @@ public final class Constants {
         public static final double SHOOTER_V = 0.118; // Unit is V/(rotations/s)
         public static final double SHOOTER_A = 0.005; // Unit is V/(rotations/s^2)
         public static final Distance SHOOTER_WHEEL_RADIUS = Inch.of(1.93);
-        public static final AngularVelocity SHOOTER_MAX_VELOCITY = RotationsPerSecond.of(91);
+        public static final AngularVelocity SHOOTER_MAX_VELOCITY = RotationsPerSecond.of(91); //default: 91
         public static final AngularVelocity SHOOTER_MIN_VELOCITY = RotationsPerSecond.of(5);
         public static final AngularVelocity SHOOTER_READY_THRESHOLD = RotationsPerSecond.of(8);
 
@@ -147,11 +147,15 @@ public final class Constants {
 
         public static final int LIGHT_LENGTH = 198;
 
+        public static final boolean CHRISTMAS_TIME = true;
+
         public static final LEDPattern COLOR_SHOOTER_ON = LEDPattern.solid(new Color(0, 255, 0));
         public static final LEDPattern COLOR_SHOOTER_OFF = LEDPattern.solid(new Color(255, 0, 0));
         public static final LEDPattern COLOR_INVALID_SHOT = LEDPattern.solid(new Color(0, 0, 255));
         public static final LEDPattern COLOR_TURRET_HOMING = LEDPattern.solid(Color.kPurple);
         public static final LEDPattern COLOR_BOT_DISABLED = LEDPattern.rainbow(255, 255).scrollAtAbsoluteSpeed(MetersPerSecond.of(0.5), Meter.of(1.0 / 144.0));
+        //public static final LEDPattern COLOR_SANTA = LEDPattern.steps(Map.of(0.00, Color.kRed, 0.29, Color.kGreen, 0.67, Color.kYellow));
+        public static final LEDPattern COLOR_SANTA = LEDPattern.steps(Map.of(0.00, Color.kRed, 0.10, Color.kGreen, 0.20, Color.kRed, 0.30, Color.kGreen, 0.40, Color.kRed, 0.50, Color.kGreen, 0.60, Color.kRed, 0.70, Color.kGreen, 0.80, Color.kRed, 0.90, Color.kGreen));
     }
 
     public final class KickerConstants {
